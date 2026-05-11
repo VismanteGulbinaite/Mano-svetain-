@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gyvūnų pasaulis</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#f5f7fa,#d7e1ec);
+    color:#222;
+}
+
+/* MENIU */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(34,34,34,0.9);
+    backdrop-filter:blur(10px);
+    padding:18px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 25px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* HEADER */
+
+header{
+    height:85vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero{
+    animation:fadeIn 2s;
+}
+
+.hero h1{
+    font-size:5rem;
+    margin-bottom:20px;
+    text-shadow:3px 3px 10px black;
+}
+
+.hero p{
+    font-size:1.5rem;
+    background:rgba(255,255,255,0.2);
+    padding:15px 25px;
+    border-radius:15px;
+    backdrop-filter:blur(5px);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* SECTIONS */
+
+section{
+    max-width:1300px;
+    margin:auto;
+    padding:80px 25px;
+}
+
+section h2{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:40px;
+    color:#333;
+}
+
+/* APIE */
+
+.about{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    font-size:19px;
+    line-height:1.9;
+}
+
+/* GRID */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card h2{
+    font-size:28px;
+    margin-bottom:15px;
+    color:#222;
+}
+
+.card p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 18px;
+    background:#333;
+    color:white;
+    border-radius:10px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.card a:hover{
+    background:#ff9800;
+}
+
+/* KONTAKTAI */
+
+.contacts{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    line-height:2.2;
+    font-size:20px;
+}
+
+.contacts a{
+    color:#333;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.contacts a:hover{
+    color:#ff9800;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENIU -->
+
+<nav>
+    <a href="#apie">Apie</a>
+    <a href="#galerija">Galerija</a>
+    <a href="#kontaktai">Kontaktai</a>
+</nav>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="hero">
+    <h1>Gyvūnų pasaulis 🐾</h1>
+    <p>Įdomūs gyvūnai vaikams ir suaugusiems</p>
+</div>
+
+</header>
+
+<!-- APIE -->
+
+<section id="apie">
+
+<h2>Apie gyvūnus</h2>
+
+<div class="about">
+
+<p>
+Gyvūnai yra labai svarbi mūsų pasaulio dalis ir gyvena įvairiose gamtos vietose.
+Kai kurie gyvūnai gyvena miškuose, džiunglėse ar vandenynuose, o kiti tampa žmonių augintiniais.
+Gyvūnai gali būti labai protingi, draugiški ir naudingi žmogui.
+Žmonės rūpinasi gyvūnų apsauga bei nykstančių rūšių išsaugojimu.
+Pasaulyje egzistuoja tūkstančiai skirtingų gyvūnų rūšių – nuo mažų žuvų iki didžiulių dramblių.
+Šioje svetainėje gali pamatyti įvairius gyvūnus ir sužinoti daugiau apie jų išvaizdą, elgesį bei gyvenimo būdą.
+</p>
+
+</div>
+
+</section>
+
+<!-- GALERIJA -->
+
+<section id="galerija">
+
+<h2>Gyvūnų galerija</h2>
+
+<div class="grid">
+
+<!-- SUNUO -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Šuo 🐶</h2>
+<p><b>Išvaizda:</b> Įvairių dydžių ir spalvų.</p>
+<p><b>Elgesys:</b> Draugiški ir ištikimi.</p>
+<p><b>Priežiūra:</b> Vedžiojimas ir maistas.</p>
+<a href="https://lt.wikipedia.org/wiki/%C5%A0uo" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- KATE -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Katė 🐱</h2>
+<p><b>Išvaizda:</b> Minkštas kailis ir aštrūs nagai.</p>
+<p><b>Elgesys:</b> Smalsios ir nepriklausomos.</p>
+<p><b>Priežiūra:</b> Kraikas ir maistas.</p>
+<a href="https://lt.wikipedia.org/wiki/Kat%C4%97" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- ARKLYS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Arklys 🐴</h2>
+<p><b>Išvaizda:</b> Didelis ir stiprus gyvūnas.</p>
+<p><b>Elgesys:</b> Ramūs ir energingi.</p>
+<p><b>Priežiūra:</b> Reikia daug vietos.</p>
+<a href="https://lt.wikipedia.org/wiki/Arklys" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- TRIUSIS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Triušis 🐰</h2>
+<p><b>Išvaizda:</b> Ilgos ausys ir minkštas kailis.</p>
+<p><b>Elgesys:</b> Ramūs ir baikštūs.</p>
+<p><b>Priežiūra:</b> Šienas ir švarus narvas.</p>
+<a href="https://lt.wikipedia.org/wiki/Triu%C5%A1is" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- PAPUGA -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Papūga 🦜</h2>
+<p><b>Išvaizda:</b> Ryškios spalvos.</p>
+<p><b>Elgesys:</b> Protingos ir aktyvios.</p>
+<p><b>Priežiūra:</b> Narvas ir vanduo.</p>
+<a href="https://lt.wikipedia.org/wiki/Pap%C5%ABga" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- ZUVIS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Žuvis 🐟</h2>
+<p><b>Išvaizda:</b> Gyvena vandenyje.</p>
+<p><b>Elgesys:</b> Ramios ir tylios.</p>
+<p><b>Priežiūra:</b> Akvariumas ir filtras.</p>
+<a href="https://lt.wikipedia.org/wiki/%C5%BDuvys" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- LIUTAS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Liūtas 🦁</h2>
+<p><b>Išvaizda:</b> Didelis laukinis katinas su karčiais.</p>
+<p><b>Elgesys:</b> Drąsūs ir stiprūs.</p>
+<p><b>Priežiūra:</b> Gyvena laukinėje gamtoje.</p>
+<a href="https://lt.wikipedia.org/wiki/Li%C5%ABtas" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- TIGRAS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549480017-d76466a4b7e8?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Tigras 🐯</h2>
+<p><b>Išvaizda:</b> Oranžinis kailis su juodomis juostomis.</p>
+<p><b>Elgesys:</b> Greiti ir stiprūs plėšrūnai.</p>
+<p><b>Priežiūra:</b> Saugomos rūšys.</p>
+<a href="https://lt.wikipedia.org/wiki/Tigras" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- DRAMBLYS -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Dramblys 🐘</h2>
+<p><b>Išvaizda:</b> Didžiausias sausumos gyvūnas.</p>
+<p><b>Elgesys:</b> Protingi ir socialūs.</p>
+<p><b>Priežiūra:</b> Reikia daug vandens ir maisto.</p>
+<a href="https://lt.wikipedia.org/wiki/Dramblys" target="_blank">Plačiau</a>
+</div>
+</div>
+
+<!-- JURU KIAULYTE -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h2>Jūrų kiaulytė 🐹</h2>
+<p><b>Išvaizda:</b> Mažas pūkuotas graužikas.</p>
+<p><b>Elgesys:</b> Draugiškos ir ramios.</p>
+<p><b>Priežiūra:</b> Reikia šieno, vandens ir daržovių.</p>
+<a href="https://lt.wikipedia.org/wiki/J%C5%ABr%C5%B3_kiaulyt%C4%97" target="_blank">Plačiau</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- KONTAKTAI -->
+
+<section id="kontaktai">
+
+<h2>Kontaktai</h2>
+
+<div class="contacts">
+
+<p><b>El. paštas:</b> info@gyvunupasaulis.lt</p>
+
+<p><b>Adresas:</b> Vilniaus g. 10, Šiauliai</p>
+
+<p>
+<b>Google Maps:</b>
+<a href="https://maps.google.com" target="_blank">
+Atidaryti žemėlapį
+</a>
+</p>
+
+<p>
+<b>Instagram:</b>
+<a href="https://instagram.com" target="_blank">
+instagram.com/gyvunupasaulis
+</a>
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Gyvūnų pasaulis. Visos teisės saugomos.</p>
+</footer>
+
+</body>
+</html>
